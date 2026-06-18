@@ -53,7 +53,7 @@ python main.py --no-ai
 | `START_TIME` | 开始时间（北京时间） | 默认120分钟前 |
 | `END_TIME` | 结束时间（北京时间） | 默认当前时间 |
 | `ES_HOST` | Elasticsearch 地址 | 内网地址 |
-| `ES_USER` | ES 用户名 | elactis |
+| `ES_USER` | ES 用户名 | elastic |
 | `ES_PASSWORD` | ES 密码 | (空) |
 | `ES_VERIFY_CERTS` | 验证 TLS 证书 | false |
 | `AI_PROVIDER` | AI 提供商 (openai/deepseek/qwen/siliconflow/custom) | openai |
